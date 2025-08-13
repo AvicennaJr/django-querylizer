@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-querylizer"
+dynamic = ["version"]
+description = "Automatic Django query performance analyzer and logger"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Fuad Habib", email = ""},
+]
+keywords = ["django", "database", "query", "performance", "monitoring"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Framework :: Django",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "Django>=3.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/AvicennaJr/django-querylizer"
+Repository = "https://github.com/AvicennaJr/django-querylizer"
+Issues = "https://github.com/AvicennaJr/django-querylizer/issues"
